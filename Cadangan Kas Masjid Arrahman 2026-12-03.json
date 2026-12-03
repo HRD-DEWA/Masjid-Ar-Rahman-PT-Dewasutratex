@@ -1,0 +1,363 @@
+{
+ "v": 1,
+ "contoh": false,
+ "updated": "2026-12-03T02:00:02.890Z",
+ "cfg": {
+  "nama": "Masjid Arrahman",
+  "unit": "PT. Dewasutratex",
+  "kota": "Cimahi",
+  "tglAwal": "2025-05-01",
+  "awalTunai": 3613000,
+  "awalBank": 0,
+  "bendahara": "",
+  "ketua": "",
+  "katIn": [
+   "Kotak Amal",
+   "Infaq Jumat",
+   "Infaq Karyawan",
+   "Donatur",
+   "Sumbangan Perusahaan",
+   "Zakat / Fidyah",
+   "Kembalian belanja",
+   "Lain-lain"
+  ],
+  "katOut": [
+   "Kebersihan & Marbot",
+   "Honor & THR Khatib / Pengurus",
+   "Listrik & Air",
+   "Perawatan & Perbaikan",
+   "Perlengkapan & Inventaris",
+   "Kegiatan PHBI / Kajian",
+   "Santunan & Donasi Sosial",
+   "Konsumsi",
+   "Lain-lain"
+  ]
+ },
+ "tx": [
+  {
+   "id": 1,
+   "t": "2025-05-10",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan Mei 2025",
+   "n": 200000
+  },
+  {
+   "id": 2,
+   "t": "2025-06-12",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan Juni 2025",
+   "n": 150000
+  },
+  {
+   "id": 3,
+   "t": "2025-07-05",
+   "j": "in",
+   "k": "Kotak Amal",
+   "a": "tunai",
+   "d": "Pembukaan Kotak Amal",
+   "n": 1965000
+  },
+  {
+   "id": 4,
+   "t": "2025-07-10",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan Juli 2025",
+   "n": 150000
+  },
+  {
+   "id": 5,
+   "t": "2025-07-31",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan Agustus 2025",
+   "n": 250000
+  },
+  {
+   "id": 6,
+   "t": "2025-08-15",
+   "j": "out",
+   "k": "Santunan & Donasi Sosial",
+   "a": "tunai",
+   "d": "Sumbangan Kematian alm Tatang Jajuli",
+   "n": 500000
+  },
+  {
+   "id": 7,
+   "t": "2025-09-09",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan September 2025",
+   "n": 150000
+  },
+  {
+   "id": 8,
+   "t": "2025-09-15",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Belanja Sabun cuci lantai",
+   "n": 105000
+  },
+  {
+   "id": 9,
+   "t": "2025-10-02",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan Oktober 2025",
+   "n": 250000
+  },
+  {
+   "id": 10,
+   "t": "2025-10-07",
+   "j": "in",
+   "k": "Kotak Amal",
+   "a": "tunai",
+   "d": "Pembukaan Kotak Amal",
+   "n": 3222000
+  },
+  {
+   "id": 11,
+   "t": "2025-11-01",
+   "j": "out",
+   "k": "Perlengkapan & Inventaris",
+   "a": "tunai",
+   "d": "Beli Monitor dan Mic dan Bracket",
+   "n": 4000000
+  },
+  {
+   "id": 12,
+   "t": "2025-11-01",
+   "j": "in",
+   "k": "Kembalian belanja",
+   "a": "tunai",
+   "d": "Kembalian beli monitor dan peralatan",
+   "n": 1011000
+  },
+  {
+   "id": 13,
+   "t": "2025-11-06",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan November 2025",
+   "n": 300000
+  },
+  {
+   "id": 14,
+   "t": "2025-12-04",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan Desember 2025",
+   "n": 300000
+  },
+  {
+   "id": 15,
+   "t": "2025-12-08",
+   "j": "out",
+   "k": "Santunan & Donasi Sosial",
+   "a": "tunai",
+   "d": "Donasi Sumatra",
+   "n": 300000
+  },
+  {
+   "id": 16,
+   "t": "2026-01-03",
+   "j": "in",
+   "k": "Kotak Amal",
+   "a": "tunai",
+   "d": "Pembukaan Kotak Amal",
+   "n": 3085000
+  },
+  {
+   "id": 17,
+   "t": "2026-01-08",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan Januari 2026",
+   "n": 300000
+  },
+  {
+   "id": 18,
+   "t": "2026-01-26",
+   "j": "out",
+   "k": "Santunan & Donasi Sosial",
+   "a": "tunai",
+   "d": "Donasi longsor Pasirlangu Cisarua",
+   "n": 1000000
+  },
+  {
+   "id": 19,
+   "t": "2026-02-12",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan bulan Februari + Maret 2026 dan Sabun lantai — sisa 82rb - beli semprotan 35rb Sisa 47 rb – dipakai kebersihan jumat",
+   "n": 500000
+  },
+  {
+   "id": 20,
+   "t": "2026-03-10",
+   "j": "out",
+   "k": "Honor & THR Khatib / Pengurus",
+   "a": "tunai",
+   "d": "THR Khotib dan Pengurus Masjid",
+   "n": 2200000
+  },
+  {
+   "id": 21,
+   "t": "2026-03-10",
+   "j": "in",
+   "k": "Kotak Amal",
+   "a": "tunai",
+   "d": "Pembukaan Kotak Amal",
+   "n": 1990000
+  },
+  {
+   "id": 22,
+   "t": "2026-04-16",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan April ( 2 jumat dan pak slamet)",
+   "n": 200000
+  },
+  {
+   "id": 23,
+   "t": "2026-05-07",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan Mei ( pak slamet dan 3 kali jumat)",
+   "n": 300000
+  },
+  {
+   "id": 24,
+   "t": "2026-05-21",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Peralatan Kebersihan — beli alat 135 , sisanya dipakai operasional kebersihan juni",
+   "n": 300000
+  },
+  {
+   "id": 25,
+   "t": "2026-07-02",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan Bulan Juli 2026",
+   "n": 500000
+  },
+  {
+   "id": 26,
+   "t": "2026-07-29",
+   "j": "out",
+   "k": "Perawatan & Perbaikan",
+   "a": "tunai",
+   "d": "Service Jam — Sisa 100 dipakai kebersihan bulan berikutnya",
+   "n": 600000
+  },
+  {
+   "id": 27,
+   "t": "2026-08-20",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan Agustus",
+   "n": 200000
+  },
+  {
+   "id": 28,
+   "t": "2026-09-12",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan September Awal",
+   "n": 250000
+  },
+  {
+   "id": 29,
+   "t": "2026-09-25",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan September Akhir",
+   "n": 250000
+  },
+  {
+   "id": 30,
+   "t": "2026-10-07",
+   "j": "out",
+   "k": "Kegiatan PHBI / Kajian",
+   "a": "tunai",
+   "d": "Sumbangan Maulid Nabi Ust Dedi Komplek BCI",
+   "n": 300000
+  },
+  {
+   "id": 31,
+   "t": "2026-10-07",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan Oktober Awal",
+   "n": 250000
+  },
+  {
+   "id": 32,
+   "t": "2026-10-29",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan Oktober Akhir",
+   "n": 250000
+  },
+  {
+   "id": 33,
+   "t": "2026-11-13",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan November Awal",
+   "n": 250000
+  },
+  {
+   "id": 34,
+   "t": "2026-11-18",
+   "j": "in",
+   "k": "Kotak Amal",
+   "a": "tunai",
+   "d": "Pembukaan Kotak Amal Maret – November 2026",
+   "n": 6280000
+  },
+  {
+   "id": 35,
+   "t": "2026-11-21",
+   "j": "out",
+   "k": "Santunan & Donasi Sosial",
+   "a": "tunai",
+   "d": "Sosial Karyawan Kecelakaan",
+   "n": 200000
+  },
+  {
+   "id": 36,
+   "t": "2026-11-26",
+   "j": "out",
+   "k": "Kebersihan & Marbot",
+   "a": "tunai",
+   "d": "Kebersihan November Akhir",
+   "n": 250000
+  }
+ ],
+ "lastBackup": "2026-12-03T02:00:02.890Z"
+}
